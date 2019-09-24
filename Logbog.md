@@ -40,6 +40,11 @@ D. 17-09-2019 Mødtes vi klokken 10:00 i vores projektlokale. Alle medlemmer var
 4. Hvad skal vi lave til næste gang 1-10-2019?
 
 **Referat 24-09-2019**
-
+D.24-09.2019 mødtes vi kl. 12:00 i vores faste lokale. Alle medlemmer var tilstede, dog kom en for sent, men med gyldig grund (læge) og fik informeret os andre i god tid, så vi vidste det.
+Vi startede med at gennemgå Teamroller og fik et nogenlunde overblik, dog er vi ikke helt fastlagt på rollerne endnu.
+Efterfølgende fik vi kort gennemgået opgave 3 & 4 fra online kurset, og dermed sikrede os at alle var godt med og forstod hvad de skulle. Ingen var i tvivl om hvad de skulle foretage sig mht. opgaverne, så alt var som det skulle.
+Efter en kort pause, gik vi igang med at gennemgå nogle af verdensmålene, samt diskutere hvilke vi syntes kunne være mest interessante/relevante at arbejde med. Derefter brugte vi en del tid på at brainstorme ideér til selve projektet, og hvordan vi kunne "flette" både verdensmål og spil sammen til noget interessant.
+Til slut læste vi op på nogle af de verdensmål, og hvilke elementer vi gerne skulle have fokus på, når selve spil-udviklingen går igang.
+Under vejledermødet fik vi snakket om... 
 
 
