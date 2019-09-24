@@ -1,0 +1,1 @@
+Denne logbog knytter sig til Semesterprojektet 2019.
