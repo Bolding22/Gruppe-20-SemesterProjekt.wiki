@@ -19,7 +19,7 @@ D. 17-09-2019 Mødtes vi klokken 10:00 i vores projektlokale. Alle medlemmer var
 4. Revision af samarbejdsaftale/vejlederaftale
     - Er alt som det skal være?
 5. GitHub
-(6. Evt. Kig på kildekode fra World of Zuul)
+6. Evt. Kig på kildekode fra World of Zuul
 
 
 **Dagsorden Vejledermøde 24-09-2019**
