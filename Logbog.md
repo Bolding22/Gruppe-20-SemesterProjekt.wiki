@@ -24,19 +24,18 @@ D. 17-09-2019 Mødtes vi klokken 10:00 i vores projektlokale. Alle medlemmer var
 
 **Dagsorden Vejledermøde 24-09-2019**
 1. Hvad har vi lavet siden sidst?
-Samarbejdskontrakt.
-Vejlederkontrakt.
-Gennemgang af verdensmål og ideer hertil.
-Gruppeidentitets øvelse.
-Gennemgang af Belbins teamroller i forhold til gruppens medlemmer.
+ - Samarbejdskontrakt.
+ - Vejlederkontrakt.
+ - Gennemgang af verdensmål og ideer hertil.
+ - Gruppeidentitets øvelse.
+ - Gennemgang af Belbins teamroller i forhold til gruppens medlemmer.
 
 2. Hvordan har vi det?
-
-Fint samarbejde indtil videre i gruppen.
+ - Fint samarbejde indtil videre i gruppen.
 
 3. Hvad skal vi lave til vejledermødet d. 24-09-2019
-Gruppens medlemmer downloader og sætter sig ind i github til næste gang.
-Tænk videre og gennemgå ideer mht. verdensmål.
+ - Gruppens medlemmer downloader og sætter sig ind i github til næste gang.
+ - Tænk videre og gennemgå ideer mht. verdensmål.
 
 4. Hvad skal vi lave til næste gang 1-10-2019?
 
