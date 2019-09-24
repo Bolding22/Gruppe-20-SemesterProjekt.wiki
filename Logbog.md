@@ -31,6 +31,7 @@ Gruppeidentitets øvelse.
 Gennemgang af Belbins teamroller i forhold til gruppens medlemmer.
 
 2. Hvordan har vi det?
+
 Fint samarbejde indtil videre i gruppen.
 
 3. Hvad skal vi lave til vejledermødet d. 24-09-2019
