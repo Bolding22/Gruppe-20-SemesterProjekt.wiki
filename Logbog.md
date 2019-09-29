@@ -10,6 +10,8 @@ Denne logbog knytter sig til Semesterprojektet 2019.
 
 **Referat 17-09-2019**
 D. 17-09-2019 Mødtes vi klokken 10:00 i vores projektlokale. Alle medlemmer var tilstede. Det første vi gjorde i dag var at lave en gruppeidentitets øvelse for, at få sat nogle grundregler og normer på plads. Således det også blev nemmere at formulere en samarbejdskontrakt og hertil også have materiale at referere til, hvis evt. konflikter skulle opstå. Efter at vi i fællesskab havde udarbejdet samarbejdskontrakten, gik vi videre med at lave vejlederkontrakten. Store dele af denne var allerede udarbejdet som et underpunkt i vores samarbejdskontrakt. Vi holdte efterfølgende en 10 mins, toilet-/ryge-/vandpause. Efter pause kiggede vi på de 17 verdensmål og snakkede om hvilke mål man eventuelt kunne inddrage i vores projekt og også på hvilken måde de muligvis kunne komme i spil og komplimentere hinanden. Således at vi kunne bruge mere end et mål. Efter dette kiggede vi på hvordan logbogen skulle udformes og aftalte hvilke punkter vi ville igennem på vores næste vejledermøde. Vejleder var i dag syg, hvilket resultere i en opsamling af hvad mødet i dag skulle have handlet om også blive et punkt på næste møde.
+***
+
 
 **Dagsorden Gruppemøde 24-09-2019**
 1. Teamroller
@@ -38,6 +40,7 @@ D. 17-09-2019 Mødtes vi klokken 10:00 i vores projektlokale. Alle medlemmer var
  - Tænk videre og gennemgå ideer mht. verdensmål.
 
 4. Hvad skal vi lave til næste gang 1-10-2019?
+- En 75% færdig udgave af en problemformulering.
 
 **Referat 24-09-2019**
 D.24-09.2019 mødtes vi kl. 12:00 i vores faste lokale. Alle medlemmer var tilstede, dog kom en for sent, men med gyldig grund (læge) og fik informeret os andre i god tid, så vi vidste det.
@@ -49,11 +52,14 @@ Under vejledermødet fik vi snakket omkring online kurset og fik afvide at det e
 Udover det blev begge kontrakter (gruppekontrakt & vejlederkontrakt) godkendt.
 Derefter fik vi snakket lidt med vejleder om vores roller og omkring selve projektet, (ideér, planer osv.)
 Til slut fik vi snakket om at vi skal have lavet problemformulering + underspørgsmål til på søndag d. 29-09.2019, og aftalte at alle laver deres bedste bud til en til fredag d. 27-09-2019 og så mødes vi og sætter dem sammen på en fornuftig måde.
+***
+
 
 **Referat af Discord-møde 28-09-2019**
-Eventuelt et underspørgsmål som omhandler klima mere eksplicit.
+- Eventuelt et underspørgsmål som omhandler klima mere eksplicit.
 
-Hovedspørgsmålet skal fokusere på at vi formidler viden.
+- Hovedspørgsmålet skal fokusere på at vi formidler viden.
+
 **Tanker som blev drøftet under udvælgelse af prototype på problemformulering.**
 1. Emnemæssigt kommer det godt omkring problemet med god balance, muligvis til den komplekse side. En god rød tråd igennem spørgsmålet.
 2. Del med overkommelig pris er vigtig og medtages og behandles i projektet, men indføres i underspørgsmål i stedet, da vi ikke tænker at det kommer til at være det primære fokus med spillet, men stadig er en betydende faktor. Det har en underliggende værdi, som ikke kan undgås når man taler om klima i fattige områder og derfor tænker vi det er indforstået, når vi taler om hvordan man får energi til hele verden.
@@ -62,6 +68,8 @@ Hovedspørgsmålet skal fokusere på at vi formidler viden.
 5. Blev fjernet pga. for mange ligheder. 
 
 Vi har valgt at gå med spørgsmål 1, med de tilhørende underspørgsmål som prototype. Markeret med gul er kandidat til at blive fjernet grundet kompleksitet.
+***
+
 
 
 **Dagsorden 01-10-2019**
@@ -76,6 +84,6 @@ Vi har valgt at gå med spørgsmål 1, med de tilhørende underspørgsmål som p
 4. Ideer til poster
 5. Indsæt nyt punkt her.
 
-
+**Referat 01-10-2019**
 
 
