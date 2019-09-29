@@ -55,13 +55,14 @@ Eventuelt et underspørgsmål som omhandler klima mere eksplicit.
 
 Hovedspørgsmålet skal fokusere på at vi formidler viden.
 **Tanker som blev drøftet under udvælgelse af prototype på problemformulering.**
-1. Emner er gode, muligvis til den komplekse side. En god rød tråd igennem spørgsmålet.
-2. Del med overkommelig pris er vigtig og medtages og behandles i projektet, men indføres i underspørgsmål i stedet, da vi ikke tænker at det kommer til at være det primære fokus med spillet, men stadig er en betydende faktor.
-3. Muligvis lidt kort, emnerne minder en del om de foregående spørgsmål. Fokus på klima var godt, men fylder måske for meget.
+1. Emnemæssigt kommer det godt omkring problemet med god balance, muligvis til den komplekse side. En god rød tråd igennem spørgsmålet.
+2. Del med overkommelig pris er vigtig og medtages og behandles i projektet, men indføres i underspørgsmål i stedet, da vi ikke tænker at det kommer til at være det primære fokus med spillet, men stadig er en betydende faktor. Det har en underliggende værdi, som ikke kan undgås når man taler om klima i fattige områder og derfor tænker vi det er indforstået, når vi taler om hvordan man får energi til hele verden.
+3. Muligvis lidt kort, emnerne minder en del om de foregående spørgsmål. Fokus på klima var godt, men fylder måske for meget. Dette fokus vil vi gerne inddrage, men måske være lidt varsomme med at vise det så eksplicit, da vi er i tvivl om vægten af det. Mangler fokus på udbredelsen af energi til områder uden energi.
 4. Har mange ligheder med nr. 1, en stor grad samme retning og emner, blot formuleret anderledes.
 5. Blev fjernet pga. for mange ligheder. 
 
 Vi har valgt at gå med spørgsmål 1, med de tilhørende underspørgsmål som prototype. Markeret med gul er kandidat til at blive fjernet grundet kompleksitet.
+
 
 **Dagsorden 01-10-2019**
 
