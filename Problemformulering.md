@@ -1,4 +1,5 @@
 _Hvordan kan vi øge viden hos den enkelte person om vigtigheden i at få bæredygtig, pålidelig og moderne energi i hele verden, samt dets påvirkning på klimaet, ved udviklingen af et lærings­spil?_
+* Hvad er FN?
 * Hvad er bæredygtig, pålidelig og moderne energi?
 * Hvilken forskel gør energi?
 * Hvor stor en del af verden har energi, men anvender ikke grøn energi?
