@@ -3,4 +3,4 @@ _Hvordan kan vi øge viden hos den enkelte person om vigtigheden i at få bæred
 * Hvilken forskel gør energi?
 * Hvor stor en del af verden har energi, men anvender ikke grøn energi?
 * Hvilke risici har brugen af ikke grøn energi på klimaet?
-* Hvordan kan prisen på grøn energi gøres universelt mere overkommelig?
+* Hvordan kan prisen på grøn energi gøres universel mere overkommelig?
