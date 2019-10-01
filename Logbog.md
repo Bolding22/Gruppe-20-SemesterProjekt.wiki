@@ -86,4 +86,22 @@ Vi har valgt at gå med spørgsmål 1, med de tilhørende underspørgsmål som p
 
 **Referat 01-10-2019**
 
+**Dagsorden Vejledermøde 01-10-2019**
+1. Hvad har vi lavet siden sidst?
+- Problemanalyse (Problemtræ)
+- Problemformulering
+* * Underspørgsmål
+- Kigget på koden
+- Kigget på layout til poster
+
+2. Hvordan har vi det?
+
+3. Hvad skal vi lave til næste gang?
+
+4. Gennemgang og færdiggørelse af problemformulering
+
+5. Poster
+
+6. Rapport?
+
 
