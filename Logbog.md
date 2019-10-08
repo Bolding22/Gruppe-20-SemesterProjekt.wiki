@@ -107,4 +107,15 @@ Til vejledermødet gennemgik Rune vores problemformulering med os, og spurgte in
 
 6. Rapport?
 
+***
 
+**Dagsorden 08-10-2019**
+1. Færdiggørelse af poster
+
+2. Arbejde med uddybelse af projektgrundlag
+
+**Referat af Gruppemøde 08-10-2019**
+Til gruppemødet i dag har vi i forhold til vores poster valgt at kombinere Introduktion og Udgangspunkt, da disse punkter i høj grad gav mere mening sammen kontra hver for sig, hvor de kom til at virke som gentagelser af hinanden. Yderligere har vi valgt at uddybe de punkter vi har på vores poster i et skriftligt projektgrundlag, som skal bruges som baggrund/"udkast" til vores endelige rapport, for at gøre arbejdet med den nemmere. Da hele denne fase vil virke knap så fjern i slutningen af gennemførselsfasen.
+
+**Referat af Postersession**
+Vi skal være skarpere på vores afgrænsning. Specielt i forhold til mål 13 skal vi overveje om det måske skal fjernes eller afgrænses nøjagtigt. Overvej at fjerne det og indføre det igennem underspørgsmål. Afgræns målgruppen, hvem er det til? Til problemanalyse, snak mere om selve problemet/konsekvenserne af manglen på viden. Mere grundig behandling af metode.
