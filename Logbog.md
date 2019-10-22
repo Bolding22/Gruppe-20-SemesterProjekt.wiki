@@ -119,3 +119,18 @@ Til gruppemødet i dag har vi i forhold til vores poster valgt at kombinere Intr
 
 **Referat af Postersession**
 Vi skal være skarpere på vores afgrænsning. Specielt i forhold til mål 13 skal vi overveje om det måske skal fjernes eller afgrænses nøjagtigt. Overvej at fjerne det og indføre det igennem underspørgsmål. Afgræns målgruppen, hvem er det til? Til problemanalyse, snak mere om selve problemet/konsekvenserne af manglen på viden. Mere grundig behandling af metode.
+
+**Dagsorden 22-10-2019**
+Fraværende: Tim og Oliver.
+0. Midtvejsevaluering
+1. Briefing om ny fase
+2. Research til vores underspørgsmål
+3. Planlægning for resten af forløbet (!)
+
+**Referat Dagsmøde**
+Dagen startede ud med at William var til midtvejsevaluering, imens Okan og Christian begyndte at lave noget research. Her fandt vi flere kilder, som kan være særdeles brugbare, med fokus på solenergi, endda specifikt i Afrika. Derudover også en kilde som viser tal over, hvordan energien i verden er fordelt ud på hhv. grøn og CO2-tung energi.
+Imens snakkede vi også om den nye fase og at vi var en smule i tvivl om hvad vi egentligt skulle igang med og hvad produktet af fasen skulle være.
+Efter en tidligere end sædvanlig samtale med vejleder (se vejlederreferat), fik vi bedre styr på dette og besluttede i fællesskab, at vi skulle udarbejde en nøje plan for resten af forløbet, hvor vi helt konkret skriver hvad vi skal og hvem der skal hvad. Dette fik vi gjort og der blev fordelt opgaver til alle medlemmer, således **alle** har forberedt noget til næste møde.
+
+**Referat Vejledermøde**
+
