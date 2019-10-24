@@ -133,4 +133,15 @@ Imens snakkede vi også om den nye fase og at vi var en smule i tvivl om hvad vi
 Efter en tidligere end sædvanlig samtale med vejleder (se vejlederreferat), fik vi bedre styr på dette og besluttede i fællesskab, at vi skulle udarbejde en nøje plan for resten af forløbet, hvor vi helt konkret skriver hvad vi skal og hvem der skal hvad. Dette fik vi gjort og der blev fordelt opgaver til alle medlemmer, således **alle** har forberedt noget til næste møde.
 
 **Referat Vejledermøde**
+* Indsamle viden
+* Designe spillet
+* Kode
+* Fokus på det konkrete og håndgribelige: Hvad skal vores spil indeholde? Ud fra dette kan vi indsamle viden.
+* Fokus på at producere hvad der skal være -> Survival mode, få lavet et konkret projekt, noget vi kan vise frem.
+* Hvad skal vi nå?
+* Mindmap – Hvordan skal spillet fungere? Hvilke rum vil vi have?
+* Sikre os at ALLE i gruppen forstår koden.
+* Få lavet en overordnet plan!
+* Design beslutninger skal skrives ned i rapporten. Skriv grundigt ned for dette.
+* Beslutningsprocessen skal skrives grundigt ned.
 
