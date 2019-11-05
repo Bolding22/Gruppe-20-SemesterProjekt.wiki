@@ -145,3 +145,20 @@ Efter en tidligere end sædvanlig samtale med vejleder (se vejlederreferat), fik
 * Design beslutninger skal skrives ned i rapporten. Skriv grundigt ned for dette.
 * Beslutningsprocessen skal skrives grundigt ned.
 
+**Dagsorden 29/10**
+1. Gennemgang af hjemme arbejde
+2. Design af spil 
+3. UML-diagram
+4. Opgaver til næste gang
+
+**Referat 29/10**
+Tim var fraværende. Okan meldte sig ud af gruppen til morgen. Vi andre havde forberedt noget hjemme arbejde, både noget kode relateret, men også design ideer til vores spil. Alle havde gode indput, så vi besluttede at lave en kombination af vores ideer, som vi samtidig fik skrevet designargumenter ned til. Derefter lavede vi et UML diagram over World og Zuul, for at danne et overblik. Alle har fået en klasse udleveret som skal laves til næste møde --- Vejledermøde, vi snakkede om gruppens interne problemer og Tim, fik stillet et ultimatum. Rune tjekkede vores UML-diagram og viste os hvordan HashMaps og tokenizer fungerede. Derudover kiggede vi på vores design af spillet og vores opgaver til næste gang og Rune, synes det så godt ud og synes vi skulle fokusere på spillet og så måtte rapporten komme i anden række. Han anbefalede at vi bare smed alt det vi har lavet ind i et dokument og fik lavet en kladde med rapportafsnittene og viste det som udkast af rapporten.
+
+
+**Dagsorden 05/11**
+1. Kig på hjemmearbejde
+2. Færdiggør spillet.
+
+**Referat**
+
+
