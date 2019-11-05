@@ -157,8 +157,9 @@ Tim var fraværende. Okan meldte sig ud af gruppen til morgen. Vi andre havde fo
 
 **Dagsorden 05/11**
 1. Kig på hjemmearbejde
-2. Færdiggør spillet.
+2. Færdiggør prototype af spillet.
+3. Opgaver til næste gang.
 
 **Referat**
-
+Vi har skrevet kode hele dagen. Vi har oprettet klasserne NPC, Credibility, Item og forbundet commandoer til disse. Alt i alt har vi nu et spil som fungerer efter hensigten. Vi mangler et pointsystem, samt nogle enkelte dialoger og vores endroom. Vejledermødet var aflyst af vejleder. 👎 
 
