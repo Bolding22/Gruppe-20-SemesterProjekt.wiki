@@ -163,3 +163,12 @@ Tim var fraværende. Okan meldte sig ud af gruppen til morgen. Vi andre havde fo
 **Referat**
 Vi har skrevet kode hele dagen. Vi har oprettet klasserne NPC, Credibility, Item og forbundet commandoer til disse. Alt i alt har vi nu et spil som fungerer efter hensigten. Vi mangler et pointsystem, samt nogle enkelte dialoger og vores endroom. Vejledermødet var aflyst af vejleder. 👎 
 
+**12/11-2019**
+1. Fremvise hjemmearbejde
+2. Gennemgang af spil og final touches (Merging)
+3. Metode
+4. UML-diagram
+5. Forberedelse af fremlæggelse
+
+**Referat**
+
