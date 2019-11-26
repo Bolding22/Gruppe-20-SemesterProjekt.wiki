@@ -171,4 +171,21 @@ Vi har skrevet kode hele dagen. Vi har oprettet klasserne NPC, Credibility, Item
 5. Forberedelse af fremlæggelse
 
 **Referat**
+Merging af koden var problemfrit og vores spil var dermed klar til fremvisning. Alt funktionalitet var på plads, vi manglede kun at udfylde nogle tekstfelter, som var udfyldt med ekesempeltekst. Vi fik lavet et UML-klassediagram over vores færdige spil, således det kunne sammenlignes med det vi havde lavet tidligere, som viste hvad vi havde, da kildekoden blev udleveret. Selve fremlæggelsen gik godt. Masser af positivt feedback. Vejleder var overrasket over, hvor langt vi var noget. Koden var pæn, dog (hvis vi fik tid) kunne vi arbejde på at gøre den mere objektorienteret, men alt i alt havde den en fin grad af objektorienteret.
+
+**19/11-2019**
+Begyndelse af 2. Iteration.
+1. Scenebuilder
+2. Grafisk udtryk
+3. Tekstbaseret -> GUI
+
+**Referat**
+Vi kiggede på Scenebuilder og fik lavet alle de rum vi skulle bruge, derefter brugte vi tid på at finde ud af hvilket grafisk udtryk vi ville have og begyndte at lege med forskellige ideer. Vi endte med selv at lave baggrundsbillederne til rummene i paint. Vi synes dette gav et "underholdende" og personligt look. Under mødet fik vi udarbejdet et af baggrundsbillederne og kiggede lidt på hvordan vi kunne implementere forskellige knapper og effekter i rummet. Det sidste vi kiggede på var hvordan vi kunne genbruge den kode vi havde skrevet til det tekstbaserede. Dette viste sig at være lidt af en udfordring og vi fik det ikke til at lykkedes helt som vi gerne ville. Vi aftale at Oliver hjemme skulle arbejde videre med det grafiske, Christian med rapporten og William med koden. Vejleder møde aflyst, til stor skuffelse.
+
+**26/11-2019**
+1. Hjemmearbejde
+2. Implementere de grafiske elementer
+3. Kode / rapport / grafik
+
+**Referat**
 
