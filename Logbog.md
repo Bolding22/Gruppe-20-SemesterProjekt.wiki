@@ -189,3 +189,44 @@ Vi kiggede på Scenebuilder og fik lavet alle de rum vi skulle bruge, derefter b
 
 **Referat**
 
+**Vejledermøde 26/11**
+Skærmbillede i spillet – afspejlet i vores analyse i rapporten VIGTIGT!
+Klar tråd – Spørgsmål i analysen –> besvarelse af det –> implementering i spillet
+Generelle større beslutninger – skriv fire linjer der lige beskriver valget.
+Arbejd problemerne igennem først (Skriv rapporten), tag et kig på den egentlige problemformulering efterfølgende og ret den evt. herefter (Husk bilag af den oprindelige problemformulering)
+Light switch heriblandt andre items (Skriv begrundelse på, hvorfor dette er implementeret i spillet)
+
+Design/Brugergrænsefladedesign:
+Hvad skal der være her? Brugergrænsefladedesign (Er det kun mht. gui??)
+Manglende rum:
+End room (slut skærm)
+Meeting room
+Velkomst rum (start skærm)
+Tekst ved indgang af rum.
+
+Logbog (rapport) Skriv for alle gruppemøder (også dem udover tirsdag :DD)
+
+
+Procesdelen: Nævn kort i rapporten at vi har været i undertal (hold relativt neutralt spørgsmål - skriv det et sted og ikke nævn det andre steder)
+30-50 sider med produkt delen (hvad er vi endt med) og procesdelen (hvordan er vi kommet frem til det)
+Kode med i rapporten - ikke kun i bilag fx
+Grundlag på hvorfor vi har valgt ikke at bruge reelle lande - simplificere problemstillingerne, derfor rigtige lande ikke bruges.
+Fiktive problemstillinger som alle kan sætte sig i, se selve problemet. 3 landsbyer/3 lande fx?
+Skriv hvorfor vi har valgt at skrive det på engelsk - design beslutning
+Demo del til eksamen: Præsenter produktet - ingen bedømmelse af hvem som snakker 
+Vi skal WOW’e censor og Rune - pitch - salgstale
+Ressourcer - prioriteringer
+
+
+**17/12-2019**
+
+**Vejledermøde**
+Personligt sprog i design delen.
+Begrebsdefinitioner: Ordliste
+Teori: Hvorfor er dette godt at lave til et spil - gamification
+
+Ikke funktionelle krav: Spillet skal formidle viden
+Metoder/Værktøj: Parprogrammeret, brugt GitHub. 
+
+
+
