@@ -188,6 +188,7 @@ Vi kiggede på Scenebuilder og fik lavet alle de rum vi skulle bruge, derefter b
 3. Kode / rapport / grafik
 
 **Referat**
+Vi kiggede på det hjemmearbejde som vi aftale til sidste møde. Der var arbejdet med koden, dele af rapporten og grafiske elementer. De grafiske elementer fik vi sat ind i spillet og fik testet af de virkede. Vi havde 
 
 **Vejledermøde 26/11**
 Skærmbillede i spillet – afspejlet i vores analyse i rapporten VIGTIGT!
@@ -196,6 +197,7 @@ Generelle større beslutninger – skriv fire linjer der lige beskriver valget.
 Arbejd problemerne igennem først (Skriv rapporten), tag et kig på den egentlige problemformulering efterfølgende og ret den evt. herefter (Husk bilag af den oprindelige problemformulering)
 Light switch heriblandt andre items (Skriv begrundelse på, hvorfor dette er implementeret i spillet)
 
+**3/12-2019**
 Design/Brugergrænsefladedesign:
 Hvad skal der være her? Brugergrænsefladedesign (Er det kun mht. gui??)
 Manglende rum:
@@ -204,9 +206,10 @@ Meeting room
 Velkomst rum (start skærm)
 Tekst ved indgang af rum.
 
-Logbog (rapport) Skriv for alle gruppemøder (også dem udover tirsdag :DD)
+**Referat**
+Vi arbejdede med parprogrammering. Vi kiggede på at implementere de nødvendige funktionaliteter i Meeting room. F.eks. at hvordan vi kunne afspejle samtalen så den bedst opfyldte vores ønsker. Derudover fik vi kigget på hvad ellers manglede og fik uddeligeret det som hjemmearbejde, således at vi næste gang var klar til at sammensætte det hele.
 
-
+**Vejledermøde 3/12**
 Procesdelen: Nævn kort i rapporten at vi har været i undertal (hold relativt neutralt spørgsmål - skriv det et sted og ikke nævn det andre steder)
 30-50 sider med produkt delen (hvad er vi endt med) og procesdelen (hvordan er vi kommet frem til det)
 Kode med i rapporten - ikke kun i bilag fx
@@ -217,10 +220,32 @@ Demo del til eksamen: Præsenter produktet - ingen bedømmelse af hvem som snakk
 Vi skal WOW’e censor og Rune - pitch - salgstale
 Ressourcer - prioriteringer
 
+**10/12-2019**
+1. Merging af kode.
+2. Indsættelse af sidste grafiske elementer
 
-**17/12-2019**
+**Referat**
+Vi brugte hele denne dag på at merge vores kode. Der var nogle konflikter i koden som vi måtte løse manuelt, hvilket kostede en del tid. Derfor brugte vi efterfølgende også tid på at teste spillet igennem, for at se om der var opstået nogle fejl som resultat af vores merge. Dette viste der sig at være og vi brugte resten af gruppemødet på at løse dette problem. Efter dette var løst kunne vi indsætte de sidste grafiske elementer.
 
 **Vejledermøde**
+Til vejledermødet snakkede vi primært om spillet. Om det overholdt de krav som var stillet det. Deruodver snakkede vi også om problemerne ved at merge. Efter dette snakkede vi om hvordan rapporten skulle udformes, specielt i forhold til analyse og design.
+
+**13/12-2019**
+1. Aflevering
+
+**Referat**
+Vi mødtes på dagen, hvor koden skulle afleveres for at tjekke de sidste små detaljer og lave eventuelle last minute ændringer, på baggrund af feedback vi havde indsamlet fra testpersoner siden sidste møde. Inden vi gik, aftalte vi hvilke dele af rapporten vi hver især skulle have lavet til næste gang.
+
+**17/12-2019**
+1. Rapport
+
+**Referat**
+Vi arbejde her hele dagen med rapportskrivning. Vi lavede processevalueringen i fælles skab og kiggede på de dele som vi hver havde skrevet hjemmefra. Gjorde disse afsnit færdige. Da dagen var slut manglede vi at skrive implementeringsafstnittet, konklusion og perspektivering. 
+
+Efter vejledermødet aftalte vi hvem der skulle skrive hvad og hvordan vi kunne forbedre vores design afsnit.
+
+**Vejledermøde**
+Vi fik feedback på nogle afsnit vi havde sendt til vejleder. Her var der både gode og dårlige punkter. Det betød at vi selvfølge måtte lægge en plan for at rettet op på de dårlige punkter.
 Personligt sprog i design delen.
 Begrebsdefinitioner: Ordliste
 Teori: Hvorfor er dette godt at lave til et spil - gamification
@@ -228,5 +253,9 @@ Teori: Hvorfor er dette godt at lave til et spil - gamification
 Ikke funktionelle krav: Spillet skal formidle viden
 Metoder/Værktøj: Parprogrammeret, brugt GitHub. 
 
+**19/12-2019**
+1. Aflevering
 
+**Referat**
+Vi brugte hele dagen på at sikre os at alle layoutmæssige detaljer var i orden, såsom billedtekster og henvisninger. efterfølgende læste vi korrektur på hele rapporten i fælleskab.
 
